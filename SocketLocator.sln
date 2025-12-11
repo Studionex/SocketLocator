@@ -5,10 +5,11 @@ VisualStudioVersion = 17.14.36301.6
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocketLocator", "SocketLocator\SocketLocator.csproj", "{B22D1251-21A9-48E7-835D-78ADAFB07B0B}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
-	ProjectSection(SolutionItems) = preProject
-		.editorconfig = .editorconfig
-	EndProjectSection
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Example", "Example", "{EB57BB90-08A7-467B-88AF-56246D1FEE13}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Server", "Server\Server.csproj", "{1AF81B3A-03B3-4CC5-B47A-D264C77CC73D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clent", "Clent\Clent.csproj", "{B2C65A9B-2873-4950-9CE0-D33F7358D2FD}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -20,11 +21,23 @@ Global
 		{B22D1251-21A9-48E7-835D-78ADAFB07B0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{B22D1251-21A9-48E7-835D-78ADAFB07B0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{B22D1251-21A9-48E7-835D-78ADAFB07B0B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1AF81B3A-03B3-4CC5-B47A-D264C77CC73D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AF81B3A-03B3-4CC5-B47A-D264C77CC73D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AF81B3A-03B3-4CC5-B47A-D264C77CC73D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AF81B3A-03B3-4CC5-B47A-D264C77CC73D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2C65A9B-2873-4950-9CE0-D33F7358D2FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2C65A9B-2873-4950-9CE0-D33F7358D2FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2C65A9B-2873-4950-9CE0-D33F7358D2FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2C65A9B-2873-4950-9CE0-D33F7358D2FD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {3557DAB5-BF7D-4591-84C0-2B4F4B0316AC}
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1AF81B3A-03B3-4CC5-B47A-D264C77CC73D} = {EB57BB90-08A7-467B-88AF-56246D1FEE13}
+		{B2C65A9B-2873-4950-9CE0-D33F7358D2FD} = {EB57BB90-08A7-467B-88AF-56246D1FEE13}
 	EndGlobalSection
 EndGlobal

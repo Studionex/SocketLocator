@@ -41,9 +41,9 @@ public class UdpSocketMap : ISocketMap{
 
         var parts = responseMessage.Split('|', StringSplitOptions.RemoveEmptyEntries);
 
-        string ip = "";
-        int dbPort = 0;
-        string hostName = "";
+        var ip = "";
+        var dbPort = 0;
+        var hostName = "";
 
         if (parts.Length >= 4)
         {
@@ -60,10 +60,8 @@ public class UdpSocketMap : ISocketMap{
 
         _info ??= hostInfo;
         return hostInfo;
-
-
     }
-    private  string GetHardDriveSerialNumber(string driveLetter)
+    private  string? GetHardDriveSerialNumber(string driveLetter)
     {
         try
         {
@@ -72,10 +70,12 @@ public class UdpSocketMap : ISocketMap{
                 driveLetter = "C";
             }
 
+#pragma warning disable CA1416
             ManagementObject disk = new ManagementObject($"Win32_LogicalDisk.DeviceID=\"{driveLetter}:\"");
             disk.Get();
 
             return disk["VolumeSerialNumber"].ToString();
+#pragma warning restore CA1416
         }
         catch (Exception ex)
         {
